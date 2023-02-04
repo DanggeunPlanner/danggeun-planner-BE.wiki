@@ -29,7 +29,7 @@ HTTP/1.0을 사용하고 `Connection: close` 헤더를 사용하게 됨.
 
 ---
 ### Controller에서 HTTP 헤더 값 조작 
-nginx 서버 설정을 해도 연결유지가 안된다면, SSE를 사용하여 구독하는 Controller를 아래와 같이 추가하여 HTTP 헤더의 값을 조작.
+nginx 서버 설정을 해도 연결유지가 안된다면, SSE를 사용하여 구독하는 Controller에 아래 코드를 추가하여 HTTP 헤더의 값을 조작.
 
 **여기서 `response`는 `HttpServletResponse`를 매개변수로 받는다.**
 * `response.setHeader("Connection", "keep-alive");`
