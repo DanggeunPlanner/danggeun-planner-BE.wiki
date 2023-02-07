@@ -1,1 +1,1 @@
-Welcome to the danggeun-planner-BE wiki!
+당근플래너 Wiki에 오신걸 환영합니다.
