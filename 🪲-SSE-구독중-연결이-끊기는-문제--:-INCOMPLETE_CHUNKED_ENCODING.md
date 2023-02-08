@@ -40,3 +40,6 @@ nginx 서버 설정을 해도 연결유지가 안된다면, SSE를 사용하여 
 **NotificationController 전체코드**
 ![에러](https://user-images.githubusercontent.com/110963294/216748848-09f1921e-ad5c-4e19-9e43-e75a316a3726.png)
 
+### 더 자세한 설명은..
+당근플래너 팀 블로그에 정리해 놓았습니다!
+https://danggeunplanner.tistory.com/entry/BE-Server-sent-eventsSSE%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%95%8C%EB%A6%BC-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0 
