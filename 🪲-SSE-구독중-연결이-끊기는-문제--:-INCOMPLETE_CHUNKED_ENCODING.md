@@ -1,3 +1,4 @@
+## 에러발생
 SSE 구독중 1분동안 연결유지를 하다가 연결이 끊기는 에러 발생.
 
 `INCOMPLETE_CHUNKED_ENCODING` 에러 확인.
